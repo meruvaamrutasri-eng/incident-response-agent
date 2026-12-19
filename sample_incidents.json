@@ -1,0 +1,26 @@
+[
+  {
+    "id": "INC001",
+    "title": "Database Connection Failure",
+    "severity": "Critical",
+    "service": "user-auth-service",
+    "symptoms": "Users cannot log in. The authentication service returns HTTP 500 errors. Database connection attempts are timing out after a recent configuration update.",
+    "status": "Investigating"
+  },
+  {
+    "id": "INC002",
+    "title": "Payment API Latency",
+    "severity": "High",
+    "service": "payment-service",
+    "symptoms": "Payment requests are taking longer than usual. API response times have increased and some requests are timing out.",
+    "status": "Resolved"
+  },
+  {
+    "id": "INC003",
+    "title": "Service Unavailable",
+    "severity": "High",
+    "service": "notification-service",
+    "symptoms": "The notification service is returning HTTP 503 errors. Messages are delayed and service health checks are failing.",
+    "status": "Resolved"
+  }
+]
